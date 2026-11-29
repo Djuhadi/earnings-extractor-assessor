@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T09:59:47+08:00",
+  "fetched_at": "2026-11-29T10:37:14+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,61 +16,61 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 395 ms"
+      "detail": "HTTP 200, 60 KB in 389 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 30 ms"
+      "detail": "HTTP 200, 60 KB in 234 ms"
     },
     {
       "name": "Earnings radar, page 3",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=200",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 17 ms"
+      "detail": "HTTP 200, 60 KB in 179 ms"
     },
     {
       "name": "Earnings radar, page 4",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=300",
       "ok": true,
-      "detail": "HTTP 200, 17 KB in 16 ms"
+      "detail": "HTTP 200, 17 KB in 260 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 47 ms"
+      "detail": "HTTP 200, 148 KB in 68 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 97 ms"
+      "detail": "HTTP 200, 1 KB in 110 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 89 ms"
+      "detail": "HTTP 200, 361 KB in 141 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 14 ms"
+      "detail": "HTTP 200, 156 KB in 18 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 50 ms"
+      "detail": "HTTP 200, 1 KB in 72 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 95 ms"
+      "detail": "HTTP 200, 657 KB in 112 ms"
     },
     {
       "name": "Meta Platforms filings list",
@@ -82,25 +82,25 @@
       "name": "Burlington Stores, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1579298/000119312526473122/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 67 ms"
+      "detail": "HTTP 200, 1 KB in 215 ms"
     },
     {
       "name": "Burlington Stores, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1579298/000119312526473122/burl-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 801 KB in 83 ms"
+      "detail": "HTTP 200, 801 KB in 161 ms"
     },
     {
       "name": "Keysight Technologies, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1601046/000160104626000040/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 57 ms"
+      "detail": "HTTP 200, 1 KB in 67 ms"
     },
     {
       "name": "Keysight Technologies, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1601046/000160104626000040/exhibit991-q426pressrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 297 KB in 69 ms"
+      "detail": "HTTP 200, 297 KB in 65 ms"
     },
     {
       "name": "Alphabet company facts",
@@ -112,25 +112,25 @@
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 19 ms"
+      "detail": "HTTP 200, 4,447 KB in 22 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 32 ms"
+      "detail": "HTTP 200, 2,745 KB in 39 ms"
     },
     {
       "name": "Burlington Stores, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001579298.json",
       "ok": true,
-      "detail": "HTTP 200, 3,059 KB in 58 ms"
+      "detail": "HTTP 200, 3,059 KB in 61 ms"
     },
     {
       "name": "Keysight Technologies, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001601046.json",
       "ok": true,
-      "detail": "HTTP 200, 3,434 KB in 847 ms"
+      "detail": "HTTP 200, 3,434 KB in 18 ms"
     }
   ],
   "files": [
