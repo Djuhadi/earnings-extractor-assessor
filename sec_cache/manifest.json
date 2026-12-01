@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-30T10:55:57+08:00",
+  "fetched_at": "2026-12-01T17:54:03+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-15",
-    "end": "2026-11-29",
+    "start": "2026-11-17",
+    "end": "2026-12-01",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,145 +14,145 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 75 ms"
+      "detail": "HTTP 200, 59 KB in 38 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 50 ms"
+      "detail": "HTTP 200, 60 KB in 14 ms"
     },
     {
       "name": "Earnings radar, page 3",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=200",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=200",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 66 ms"
-    },
-    {
-      "name": "Earnings radar, page 4",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=300",
-      "ok": true,
-      "detail": "HTTP 200, 17 KB in 51 ms"
+      "detail": "HTTP 200, 6 KB in 18 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 65 ms"
+      "detail": "HTTP 200, 149 KB in 264 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 111 ms"
+      "detail": "HTTP 200, 1 KB in 37 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 137 ms"
+      "detail": "HTTP 200, 361 KB in 155 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 69 ms"
+      "detail": "HTTP 200, 156 KB in 25 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 25 ms"
+      "detail": "HTTP 200, 1 KB in 78 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 276 ms"
+      "detail": "HTTP 200, 657 KB in 148 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 82 ms"
+      "detail": "HTTP 200, 153 KB in 18 ms"
     },
     {
-      "name": "ESCO TECHNOLOGIES INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/866706/000110465926130152/index.json",
+      "name": "NVIDIA CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 38 ms"
+      "detail": "HTTP 200, 1 KB in 31 ms"
     },
     {
-      "name": "ESCO TECHNOLOGIES INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/866706/000110465926130152/tm2629609d1_ex99-1.htm",
+      "name": "NVIDIA CORP filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/0001045810-26-000088-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 214 KB in 50 ms"
+      "detail": "HTTP 200, 10 KB in 48 ms"
     },
     {
-      "name": "SunPower Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026122000/index.json",
+      "name": "NVIDIA CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 41 ms"
+      "detail": "HTTP 200, 340 KB in 36 ms"
     },
     {
-      "name": "SunPower Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026122000/ea031290001ex99-1.htm",
+      "name": "KOHLS Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526473133/index.json",
       "ok": true,
-      "detail": "HTTP 200, 52 KB in 69 ms"
+      "detail": "HTTP 200, 4 KB in 27 ms"
+    },
+    {
+      "name": "KOHLS Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526473133/d168523dex991.htm",
+      "ok": true,
+      "detail": "HTTP 200, 145 KB in 35 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 126 ms"
+      "detail": "HTTP 200, 3,175 KB in 56 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 95 ms"
+      "detail": "HTTP 200, 4,447 KB in 28 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 86 ms"
+      "detail": "HTTP 200, 2,745 KB in 24 ms"
     },
     {
-      "name": "ESCO TECHNOLOGIES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000866706.json",
+      "name": "NVIDIA CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
       "ok": true,
-      "detail": "HTTP 200, 3,227 KB in 380 ms"
+      "detail": "HTTP 200, 3,997 KB in 22 ms"
     },
     {
-      "name": "SunPower Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838987.json",
+      "name": "KOHLS Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885639.json",
       "ok": true,
-      "detail": "HTTP 200, 1,788 KB in 120 ms"
+      "detail": "HTTP 200, 2,842 KB in 499 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000866706.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000885639.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001045810.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001838987.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
     "efts.sec.gov_search-index_from200.json",
-    "efts.sec.gov_search-index_from300.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
+    "www.sec.gov_Archives_edgar_data_1045810_000104581026000088_0001045810-26-000088-index.htm",
+    "www.sec.gov_Archives_edgar_data_1045810_000104581026000088_index.json",
+    "www.sec.gov_Archives_edgar_data_1045810_000104581026000088_q3fy27pr.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1838987_000121390026122000_ea031290001ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1838987_000121390026122000_index.json",
-    "www.sec.gov_Archives_edgar_data_866706_000110465926130152_index.json",
-    "www.sec.gov_Archives_edgar_data_866706_000110465926130152_tm2629609d1_ex99-1.htm"
+    "www.sec.gov_Archives_edgar_data_885639_000119312526473133_d168523dex991.htm",
+    "www.sec.gov_Archives_edgar_data_885639_000119312526473133_index.json"
   ]
 }
